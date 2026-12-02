@@ -1,1 +1,1 @@
-from . import cliente
+from ...equipo_prestamos.models import cliente
