@@ -2,3 +2,5 @@ python odoo/odoo-bin --config=odoo-dev.conf -u equipo_prestamos -d odoo19_dev --
 
 modelos y seguridad en Odoo 
 construcicon de modelos 
+
+holsss:)
