@@ -1,4 +1,3 @@
-# models/equipo.py
 from odoo import fields, models
 
 
@@ -9,7 +8,7 @@ class Equipo(models.Model):
     name = fields.Char(string='Nombre', required=True)
     codigo = fields.Char(string='Código de inventario')
     marca_id = fields.Many2one(
-        'equipo.marcas',
+        'equipo.prestamos.marca',
         string='Marca',
     )
     categoria = fields.Selection([
@@ -23,3 +22,9 @@ class Equipo(models.Model):
         ('prestado', 'Prestado'),
         ('mantenimiento', 'En mantenimiento'),
     ], string='Estado', default='disponible')
+
+    prestamo_ids = fields.One2many(
+        comodel_name='equipo.prestamos.prestamo',
+        inverse_name='equipo_id',
+        string='Historial de préstamos',
+    )

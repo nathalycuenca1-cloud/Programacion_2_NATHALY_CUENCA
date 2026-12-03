@@ -22,9 +22,11 @@ Permite registrar equipos, marcas y el estado de disponibilidad para préstamos.
     # always loaded
     'data': [
         'security/ir.model.access.csv',
-        'views/views.xml',
         'views/templates.xml',
         'views/equipo_views.xml',
+        'views/marca_views.xml',
+        'views/etiqueta_views.xml',
+        'views/prestamo_views.xml',
     ],
     # only loaded in demonstration mode
     'demo': [
